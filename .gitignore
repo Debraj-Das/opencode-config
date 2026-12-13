@@ -1,0 +1,12 @@
+# Machine secrets and pairing data. Never commit these.
+service.json
+auth.json
+.env
+.env.*
+*.key
+*.pem
+
+# Logs and junk
+*.log
+node_modules/
+.DS_Store
